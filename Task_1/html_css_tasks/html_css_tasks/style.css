@@ -1,0 +1,212 @@
+/* Simple CSS for both tasks */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Times New Roman", serif;
+}
+
+/* Home page */
+body:not(.doctor-page):not(.travel-page) {
+    text-align: center;
+    padding-top: 80px;
+}
+
+.links {
+    margin-top: 40px;
+}
+
+.links a {
+    display: block;
+    width: 280px;
+    margin: 15px auto;
+    padding: 15px;
+    background-color: #123044;
+    color: white;
+    text-decoration: none;
+}
+
+/* Doctor Appointment Form */
+
+.doctor-page {
+    background-color: white;
+}
+
+.doctor-container {
+    width: 1100px;
+    margin: 0 auto;
+    display: flex;
+}
+
+.doctor-picture {
+    width: 560px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+}
+
+.doctor-picture img {
+    width: 560px;
+    height: 634px;
+    object-fit: cover;
+}
+
+.appointment-form {
+    width: 540px;
+    padding: 25px 20px;
+}
+
+.appointment-form h1 {
+    text-align: center;
+    font-size: 32px;
+    margin: 0 0 22px;
+}
+
+.appointment-form hr {
+    border: 0;
+    border-top: 2px solid red;
+    margin-bottom: 30px;
+}
+
+.form-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-bottom: 23px;
+    font-size: 16px;
+}
+
+.form-row > label:first-child {
+    width: 95px;
+    flex-shrink: 0;
+}
+
+.form-row input[type="text"],
+.form-row input[type="tel"] {
+    width: 177px;
+    height: 21px;
+}
+
+.form-row input[type="date"] {
+    width: 116px;
+    height: 23px;
+}
+
+.form-row input[type="time"] {
+    width: 98px;
+    height: 23px;
+}
+
+.form-row textarea {
+    width: 315px;
+    height: 66px;
+    resize: both;
+}
+
+.small-label {
+    width: auto !important;
+    white-space: nowrap;
+    margin-left: -8px;
+}
+
+.small-label input {
+    margin: 0 2px 0 0;
+}
+
+.appointment-types {
+    margin-bottom: 6px;
+}
+
+.appointment-types p {
+    margin: 0 0 2px;
+}
+
+.check-label {
+    display: block;
+    width: auto !important;
+    margin: 2px 0;
+}
+
+.appointment-types input {
+    margin: 0 5px 0 0;
+}
+
+.appointment-form button {
+    margin-left: 105px;
+    padding: 2px 8px;
+}
+
+/* MISR Travels */
+
+.travel-page {
+    background-color: #0d1f2d;
+    color: #9c9c9c;
+    padding: 25px 5px;
+}
+
+.travel-page h1 {
+    color: #a78b2b;
+    font-size: 32px;
+    margin: 0 0 22px;
+}
+
+.intro {
+    font-size: 18px;
+    margin-bottom: 18px;
+}
+
+.travel-grid {
+    display: grid;
+    grid-template-columns: 278px 215px 248px 215px;
+    grid-auto-rows: 145px;
+    gap: 3px 0;
+    background-color: #41639b;
+    width: 954px;
+}
+
+.travel-text {
+    padding: 36px 3px 0;
+    color: #111;
+    font-family: "Comic Sans MS", cursive;
+    font-size: 13px;
+    line-height: 1.15;
+}
+
+.travel-grid img {
+    width: 215px;
+    height: 142px;
+    object-fit: cover;
+    border: 1px solid #111;
+}
+
+/* Keep the layout similar to the reference on smaller screens */
+@media (max-width: 1000px) {
+    .doctor-container {
+        width: 100%;
+    }
+
+    .doctor-picture {
+        width: 50%;
+    }
+
+    .doctor-picture img {
+        width: 100%;
+        height: auto;
+    }
+
+    .appointment-form {
+        width: 50%;
+    }
+
+    .travel-grid {
+        width: 100%;
+        grid-template-columns: 29% 22% 27% 22%;
+    }
+
+    .travel-grid img {
+        width: 100%;
+    }
+}
